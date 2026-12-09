@@ -1,12 +1,13 @@
 """The funniest thing your phone would say.
 
 Writes one line, in the phone's own voice, to /output/entry.txt.
+The phone stalls at 1% on purpose — not dying, just watching the panic.
 Deterministic, stdlib-only, no network, no clock, no randomness.
 """
 
 import os
 
-ENTRY = "I've been at 1% for twenty minutes. I'm just doing it to watch you panic."
+ENTRY = "I've been at 1% for twenty whole minutes. I'm not dying. I'm watching you panic."
 
 
 def main():
